@@ -1,3 +1,16 @@
+# Domain redirects stay above the SPA fallback: Netlify applies the first rule that matches.
+[[redirects]]
+  from = "https://shifumiapp.com/*"
+  to = "https://shifumi.fefz.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.shifumiapp.com/*"
+  to = "https://shifumi.fefz.dev/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
